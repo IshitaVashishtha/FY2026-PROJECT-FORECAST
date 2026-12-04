@@ -1,3 +1,9 @@
+[Download the Excel model](FY26_Project_Cost_Model.xlsx)
+
+![Summary](Summary.png)
+![Assumptions](Assumptions.png)
+![Checks](Checks.png)
+
 # FY26 Project Labour Cost Model: Actual vs Budget vs Forecast
 
 In one sentence
